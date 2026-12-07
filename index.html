@@ -1,22 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My Proposal</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe5ef">
+  <title>Happy Birthday, Sangram Baral!</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="sparkle-layer" aria-hidden="true"></div>
 
-    <div class="container">
-        <h1 id="title">Hey ❤️</h1>
-        <p id="message">I have something special to ask you...</p>
-
-        <div class="buttons">
-            <button onclick="showLove()">Yes 💖</button>
-            <button onclick="moveNo(this)">No 🙈</button>
+  <main>
+    <section class="intro screen" id="intro">
+      <div class="intro-card">
+        <p class="eyebrow">A little surprise is waiting for you</p>
+        <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open your birthday gift">
+          <div class="gift-bow"><i></i><i></i></div>
+          <div class="gift-lid"></div>
+          <div class="gift-box"><span></span></div>
         </div>
-    </div>
+        <h1>For <span>Sangram</span></h1>
+        <p class="hint">Tap the gift to open your surprise</p>
+        <button class="open-btn" id="openGift">Open My Gift 🎁</button>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="celebration screen hidden" id="celebration">
+      <header class="hero">
+        <p class="eyebrow">Today is all about you</p>
+        <h1>Happy Birthday<br><span>SANGRAM BARAL</span></h1>
+        <p class="subtitle">Wishing you a day filled with love, laughter and beautiful memories.</p>
+      </header>
+
+      <section class="tree-section">
+        <div class="tree-title">A heart full of good wishes</div>
+        <div class="heart-tree" aria-label="Animated heart tree">
+          <div class="trunk"></div>
+          <div class="branch branch-left"></div>
+          <div class="branch branch-right"></div>
+          <div class="heart-crown" id="heartCrown"></div>
+          <div class="tree-ground"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section">
+        <p class="eyebrow">Little moments, big memories</p>
+        <h2>Smile Gallery 📸</h2>
+        <div class="gallery" id="gallery">
+          <figure><img src="assets/sangram-1.webp" alt="Sangram in a maroon hoodie"><figcaption>Keep shining ✨</figcaption></figure>
+          <figure><img src="assets/sangram-2.webp" alt="Sangram outdoors wearing sunglasses"><figcaption>Stay awesome 💫</figcaption></figure>
+          <figure><img src="assets/sangram-3.jpg" alt="Sangram sitting outdoors"><figcaption>Make memories 🌿</figcaption></figure>
+          <figure><img src="assets/sangram-4.webp" alt="Sangram standing outdoors"><figcaption>Keep smiling ❤️</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="wish-card">
+        <div class="cake">🎂</div>
+        <h2>Make a wish, Sangram!</h2>
+        <p>May this new year of your life bring new adventures, success, happiness and everything your heart wishes for.</p>
+        <div class="signature">With lots of love ❤️</div>
+      </section>
+      <footer>Made with ❤️ for SANGRAM BARAL</footer>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" src="assets/birthday-music.mp3" preload="auto" loop></audio>
+  <button class="music-toggle hidden" id="musicToggle" aria-label="Pause music">♫ <span>Music On</span></button>
+  <script src="script.js"></script>
 </body>
 </html>
